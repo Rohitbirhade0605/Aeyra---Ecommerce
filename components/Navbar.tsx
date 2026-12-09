@@ -2,9 +2,9 @@
 
 import Image from 'next/image'
 import Link from 'next/link'
-import { usePathname, useRouter } from 'next/navigation';
-import { Search, UserRound, Handbag, Menu } from 'lucide-react';
-import React from 'react'
+import { usePathname } from 'next/navigation';
+import { Search, UserRound, Handbag, Menu, X } from 'lucide-react';
+import { useState } from 'react'
 
 
 const navLink = [
@@ -17,28 +17,33 @@ const navLink = [
 const Navbar = () => {
 
   const pathname = usePathname();
-  const router = useRouter();
+  const [isOpen, setIsOpen] = useState(false)
 
   return (
-    <div>
+    <>
     
        <header>
          <nav className=' h-16 border-b border-gray-200 flex items-center justify-around' >
+
+
+        {/* Logo for our website  */}
 
           <div>
             <Link href="/">
              <Image 
                src="/blue.webp"
                alt='Aeyra logo'
-               height={60} 
-               width={110}
+               height={50} 
+               width={105}
                preload
              />
             </Link>
-            </div>
+          </div>
 
-          <div>
 
+        {/* Navigation for our desktop site  */}
+
+          <div className='hidden md:flex'>
               {navLink.map((nav)=> {
                 const isActive = pathname === nav.href;
 
@@ -49,28 +54,53 @@ const Navbar = () => {
                </Link> 
               );
               })}
-
           </div>
 
-          <div >
-            <button className="mx-2 hover:bg-gray-200 rounded-full p-2" onClick={() => router.push("/search")}>
+
+          <div className='flex'>
+            <Link href={"/search"} className="mx-2 hover:bg-gray-200 rounded-full p-2" >
                <Search size={24} />
-            </button>
-            <button className="mx-2 hover:bg-gray-200 rounded-full p-2" onClick={() => router.push("/account")}>
+            </Link>
+            <Link href={"/user"} className="mx-2 hover:bg-gray-200 rounded-full p-2" >
               <UserRound size={24} />
-            </button>
-            <button className="mx-2 hover:bg-gray-200 rounded-full p-2" onClick={() => router.push("/cart")}>
+            </Link>
+            <Link href={"/cart"} className="mx-2 hover:bg-gray-200 rounded-full p-2" >
               <Handbag size={24} />
-            </button>
-            <button className="mx-2 hidden">
-              <Menu size={24} />
+            </Link>
+
+
+          {/* toggle for mobile navigation menu  */}
+
+            <button className="mx-2 md:hidden" 
+                    onClick={ () => setIsOpen(!isOpen) }>
+                    {isOpen ? <X /> : <Menu size={24} />}
             </button>
           </div>
 
          </nav>
+
+
+        {/* Smaller screen based navigatin  */}
+
+          { isOpen && (
+          <div className='flex flex-col p-5 gap-5 text-gray-500 font-medium'>
+             {navLink.map( (nav) => { 
+                return(
+                  <Link 
+                    href={nav.href} 
+                    key={nav.href} 
+                    onClick={() => setIsOpen(false)}>{nav.name}
+                  </Link>
+                )
+             })}
+
+             <Link className='bg-black text-white text-center p-2 rounded-md ' href={"/sign-in"}>Sign In</Link>
+          </div>
+         )}
+
        </header>
 
-    </div>
+    </>
   )
 }
 
