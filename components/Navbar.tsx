@@ -28,13 +28,14 @@ const Navbar = () => {
 
         {/* Logo for our website  */}
 
-          <div>
+          <div className='shrink-0'>
             <Link href="/">
              <Image 
                src="/blue.webp"
                alt='Aeyra logo'
-               height={50} 
-               width={105}
+               height={641} 
+               width={1933}
+               className='w-26 h-auto'
                preload
              />
             </Link>
@@ -58,13 +59,13 @@ const Navbar = () => {
 
 
           <div className='flex'>
-            <Link href={"/search"} className="mx-2 hover:bg-gray-200 rounded-full p-2" >
+            <Link href={"/search"} className="mx-1 hover:bg-gray-200 rounded-full p-2" >
                <Search size={24} />
             </Link>
-            <Link href={"/user"} className="mx-2 hover:bg-gray-200 rounded-full p-2" >
+            <Link href={"/user"} className="mx-1 hover:bg-gray-200 rounded-full p-2" >
               <UserRound size={24} />
             </Link>
-            <Link href={"/cart"} className="mx-2 hover:bg-gray-200 rounded-full p-2" >
+            <Link href={"/cart"} className="mx-1 hover:bg-gray-200 rounded-full p-2" >
               <Handbag size={24} />
             </Link>
 
