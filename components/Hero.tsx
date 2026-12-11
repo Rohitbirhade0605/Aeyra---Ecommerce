@@ -1,0 +1,53 @@
+import Link from 'next/link'
+import React from 'react'
+import Image from 'next/image'
+
+const Hero = () => {
+  return (
+    <section className='p-12 md:grid grid-cols-[35%_65%] gap-6 flex flex-col-reverse'>
+
+        
+        <div>
+            <p className='max-w-50 bg-gray-200 text-gray-500 p-2 rounded-full text-sm font-medium '>
+              🌟 Latest Collection 2027 
+            </p>
+
+            <h1 className='md:text-5xl text-3xl font-bold mt-8 text-center md:text-left'>Redefine Your Style with Premium Fashion Brands</h1>
+
+            <p className='text-gray-500 text-lg mt-8 text-center md:text-left'>Discover premium fashion brands, timeless essentials, and the latest trends for men and women. Find your style and make every look effortlessly refined.</p>
+
+           <div className='mt-12 flex flex-col lg:block'>
+            <Link className='bg-gray-800 text-white font-medium rounded-sm py-4 px-8 mr-3 hover:bg-black transition' 
+                  href={"/shop"}>
+                  Shop Now
+            </Link>
+            <Link className='bg-white text-black font-medium border border-gray-200 rounded-sm py-4 px-8 lg:ml-3 hover:bg-gray-100 hover:border-gray-200 transition mt-5' 
+                  href={"/about"}>Learn More</Link>
+           </div>
+
+        </div>
+
+
+           {/* div og */}
+           <div className='relative col-start-2 '> 
+              <Image
+              src={"/modelhero.webp"}
+              alt='model for homepage'
+              width={1344}
+              height={756}
+              className='rounded-2xl h-full w-210 object-cover object-[75%_0%]'
+              preload
+              />
+
+              <div className='bg-white rounded-lg p-3 absolute bottom-[6%] left-[3%] w-20 h-18 md:w-auto md:h-auto'>
+                  <p className='text-gray-500 text-xs text-wrap md:text-base'>Starting From</p>
+                  <h2 className='font-bold md:text-2xl mt-1 text-sm'>₹1,200</h2>
+              </div>
+           </div>
+
+
+    </section>
+  )
+}
+
+export default Hero
