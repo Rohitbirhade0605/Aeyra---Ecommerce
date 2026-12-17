@@ -8,13 +8,13 @@ const Hero = () => {
 
         
         <div>
-            <p className='max-w-50 bg-gray-200 text-gray-500 p-2 rounded-full text-sm font-medium '>
+            <p className='max-w-50 bg-gray-200 text-gray-500 p-2 rounded-full text-[12px] md:text-sm font-medium text-center'>
               🌟 Latest Collection 2027 
             </p>
 
-            <h1 className='md:text-5xl text-3xl font-bold mt-8 text-center md:text-left'>Redefine Your Style with Premium Fashion Brands</h1>
+            <h1 className='md:text-5xl text-2xl font-bold mt-8 text-center md:text-left'>Redefine Your Style with Premium Fashion Brands</h1>
 
-            <p className='text-gray-500 text-lg mt-8 text-center md:text-left'>Discover premium fashion brands, timeless essentials, and the latest trends for men and women. Find your style and make every look effortlessly refined.</p>
+            <p className='text-gray-500 text-base mt-8 text-center md:text-left '>Discover premium fashion brands, timeless essentials, and the latest trends for men and women. Find your style and make every look effortlessly refined.</p>
 
            <div className='mt-12 flex flex-col lg:block'>
             <Link className='bg-gray-800 text-white font-medium rounded-sm py-4 px-8 mr-3 hover:bg-black transition' 
