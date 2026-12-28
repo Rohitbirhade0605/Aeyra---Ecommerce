@@ -4,7 +4,7 @@ import {RefreshCw, RotateCcw, Headset} from 'lucide-react'
 const WhyShop = () => {
   return (
     <section className='border-b mt-30 border-gray-200'>
-        <h1 className='text-2xl md:text-4xl font-bold  text-center my-5'>Why Shop With Us</h1>
+        <h2 className='text-2xl md:text-4xl font-bold  text-center my-5'>Why Shop With Us</h2>
         <p className='text-gray-500 text-base md:text-lg max-w-[50%] mx-auto  text-center'>We are committed to providing a seamless shopping experience with premium products and exceptional customer service.</p>
 
         <div className='md:flex md:gap-2 text-center justify-center items-center'>

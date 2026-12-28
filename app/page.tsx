@@ -1,7 +1,7 @@
-import Hero from "@/components/Hero";
-import LatestCollection from "@/components/LatestCollection";
-import BestSeller from "@/components/BestSeller";
-import WhyShop from "@/components/WhyShop";
+import Hero from "@/components/home/Hero";
+import LatestCollection from "@/components/home/LatestCollection";
+import BestSeller from "@/components/home/BestSeller";
+import WhyShop from "@/components/home/WhyShop";
 
 export default function Home() {
   return (

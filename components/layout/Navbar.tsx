@@ -73,7 +73,7 @@ const Navbar = () => {
           {/* toggle for mobile navigation menu  */}
 
             <button className="mx-2 md:hidden" 
-                    onClick={ () => setIsOpen(!isOpen) }>
+                    onClick={ () => setIsOpen(prev => !prev) }>
                     {isOpen ? <X /> : <Menu size={24} />}
             </button>
           </div>

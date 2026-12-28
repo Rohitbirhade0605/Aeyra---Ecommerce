@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import React from 'react'
 import Image from 'next/image'
-import GetYear from './GetYear'
+import GetYear from '../GetYear'
 
 const Hero = () => {
 
@@ -9,9 +9,9 @@ const Hero = () => {
     <section className='p-12 md:grid grid-cols-[35%_65%] gap-6 flex flex-col-reverse'>
 
         
-        <div>
+        <section>
             <p className='max-w-50 bg-gray-200 text-gray-500 p-2 rounded-full text-[12px] md:text-sm font-medium text-center'>
-              🌟 Latest Collection <GetYear/> 
+              🌟 Latest Collection <GetYear/>
             </p>
 
             <h1 className='md:text-5xl text-2xl font-bold mt-8 text-center md:text-left'>Redefine Your Style with Premium Fashion Brands</h1>
@@ -29,11 +29,11 @@ const Hero = () => {
             </Link>
            </div>
 
-        </div>
+        </section>
 
 
            {/* div og */}
-           <div className='relative col-start-2 '> 
+           <section className='relative col-start-2 '> 
               <Image
               src={"/modelhero.webp"}
               alt='model for homepage'
@@ -47,7 +47,7 @@ const Hero = () => {
                   <p className='text-gray-500 text-xs text-wrap md:text-base'>Starting From</p>
                   <h2 className='font-bold md:text-2xl mt-1 text-sm'>₹1,200</h2>
               </div>
-           </div>
+           </section>
 
 
     </section>

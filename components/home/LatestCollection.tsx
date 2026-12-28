@@ -1,19 +1,20 @@
 import Link from 'next/link'
+import React from 'react'
 import Image from 'next/image'
-import { bestSeller } from '@/data/collection'
+import { collectionData } from '@/data/collection'
 
-const BestSeller = () => {
+const LatestCollection = () => {
   return (
     <section>
 
         <div className='text-center'>
-        <h1 className='font-bold text-2xl md:text-4xl my-3 mt-10'>Best Sellers</h1>
-        <p className='text-gray-500 text-base md:text-lg max-w-[40%] mx-auto text-center'>Discover our most-loved pieces, carefully selected by thousands of happy customers. Timeless styles designed to elevate your wardrobe.</p>
+        <h2 className='font-bold text-2xl md:text-4xl my-3 mt-10'>Latest Collections</h2>
+        <p className='text-gray-500 text-base md:text-lg'>Explore the latest styles and newest arrivals.</p>
         </div>
 
 
       <div className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 m-18 '>
-          {bestSeller.map( (items) => {
+          {collectionData.map( (items) => {
              return(
             <div key={items.id} 
             className='group rounded-2xl overflow-hidden border border-gray-200 hover:shadow-lg hover:-translate-y-2  transition-all duration-400'>
@@ -42,4 +43,4 @@ const BestSeller = () => {
   )
 }
 
-export default BestSeller
+export default LatestCollection
